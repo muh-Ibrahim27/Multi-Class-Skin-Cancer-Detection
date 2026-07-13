@@ -1,0 +1,25 @@
+# Environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Data & model artifacts (too big / not for VCS)
+data/
+artifacts/
+*.keras
+*.h5
+*.pt
+yolov8*.pt
+
+# Scratch outputs
+preprocessing_stages.png
+yolo_label_check.png
+
+# OS / IDE
+.DS_Store
+*.log

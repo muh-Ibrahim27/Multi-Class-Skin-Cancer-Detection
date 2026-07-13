@@ -1,0 +1,18 @@
+Provider: Harvard Dataverse
+Content: text/plain; charset="utf-8"
+TY  - DATA
+T1  - The HAM10000 dataset, a large collection of multi-source dermatoscopic images of common pigmented skin lesions
+AU  - Tschandl, Philipp
+A2  - ViDIR Group
+C3  - Digital dermatoscopic images
+DO  - doi:10.7910/DVN/DBW86T
+ET  - V4
+KW  - Dermatoscopy
+LA  - English
+PY  - 2018
+SE  - 2018-06-04 11:06:27.844
+UR  - https://doi.org/10.7910/DVN/DBW86T
+PB  - Harvard Dataverse
+C1  - HAM10000_metadata.tab
+C2  - UNF:6:WcXiQYE2FEvxfOZzDTqmyQ==
+ER  - 

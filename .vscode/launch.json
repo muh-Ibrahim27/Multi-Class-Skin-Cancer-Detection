@@ -1,0 +1,56 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "1 · Prepare metadata",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.data.prepare_metadata",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "2 · Build YOLO dataset",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.data.build_yolo_dataset",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "3 · Train classifier",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.train_classifier",
+      "args": ["--backbone", "efficientnet"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "4 · Train YOLO",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.train_yolo",
+      "args": ["--model", "yolov8n.pt", "--epochs", "60"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "5 · Evaluate",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.evaluate",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "6 · Streamlit app",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "streamlit",
+      "args": ["run", "app/app.py"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}
